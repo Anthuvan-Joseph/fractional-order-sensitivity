@@ -23,7 +23,7 @@ fig,axs=plt.subplots(1,2,figsize=(6.6,3.0),sharey=False)
 for j,(ax,lab) in enumerate(zip(axs,[r'$|\partial_\alpha h(x,t)|$',r'$|\partial_\beta h(x,t)|$'])):
     for i,(t,c,ls) in enumerate(zip(TP,SEQ,['-','--','-.'])):
         ax.plot(x,abs(prof[i,j+1]),color=c,ls=ls,label=r'$t=%g$'%t)
-    ax.set_xlabel(r'$x$'); ax.set_ylabel(lab); ax.set_title('(a)' if j==0 else '(b)',fontsize=9,color=TXT,loc='left')
+    ax.set_xlabel(r'$x$'); ax.set_ylabel(lab); ax.set_title('A' if j==0 else 'B',fontsize=10,color=TXT,loc='left',fontweight='bold')
     ax.grid(True); ax.set_xlim(0,1); ax.set_ylim(0,None)
 hd,lb=axs[0].get_legend_handles_labels()
 fig.legend(hd,lb,loc='upper center',ncol=3,fontsize=8,bbox_to_anchor=(0.5,1.0),handlelength=2.8,columnspacing=2.0)
