@@ -2,7 +2,7 @@
 
 Python code that reproduces all numerical results, tables and figures in Section 7 (Numerical illustration) of the paper
 
-> A. J. Benjamin, K. Yenoke, C. Nicholas, *Differentiability and Stable Identification of the Fractional Orders in a Space–Time Fractional Initial-Boundary Value Problem*, submitted to Zeitschrift für angewandte Mathematik und Physik (ZAMP).
+> K. Yenoke, A. J. Benjamin, C. Nicholas, *Differentiability and Stable Identification of the Fractional Orders in a Space–Time Fractional Initial-Boundary Value Problem*, submitted to Journal of Inverse and Ill-posed Problems.
 
 ## Requirements
 
